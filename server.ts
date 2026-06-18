@@ -404,7 +404,8 @@ function computeDayStreakFromEventsDayRows(rows: Array<{ eventDate: string; adde
   return { streak, lastActiveDate: todayStr };
 }
 
-async function refreshBadges(profile: UserProfile, dayStreak: number): Promise<string[]> {
+//async function refreshBadges(profile: UserProfile, dayStreak: number): Promise<string[]> {
+async function refreshBadges(profile: UserProfile, dayStreak: number = profile.streak): Promise<string[]> {
   const currentBadges = new Set<string>();
   const actions = profile.loggedActions;
 
