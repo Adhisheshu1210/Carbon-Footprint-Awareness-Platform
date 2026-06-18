@@ -10,6 +10,8 @@ EcoTrace helps individuals **track daily eco-actions**, visualize their estimate
 
 # Demo Video
 ## YouTube Demo: https://www.youtube.com/watch?v=JCERvxT2qTk
+
+## Live Demo: https://ecotrace-175792018688.asia-south1.run.app/
 ---
 
 ## Problem Statement
