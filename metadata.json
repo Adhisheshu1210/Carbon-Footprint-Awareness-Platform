@@ -1,0 +1,6 @@
+{
+  "name": "EcoTrace",
+  "description": "Carbon footprint awareness platform to trace, track, and reduce daily emissions with gamified action logs and calculators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
